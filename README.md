@@ -34,3 +34,4 @@ Run `mvn test` or use IntelliJ to run tests in `src/test/java`.
 - Adding scheduled triggers, alternate execution strategies, or external runner services is straightforward by adding new services/components.
 - To support high availability and scaling: introduce a message broker (Kafka/RabbitMQ) and distributed coordination for leader election.
 
+# job-scheduler-service
