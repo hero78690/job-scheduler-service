@@ -1,0 +1,7 @@
+.mvn/
+target/
+*.log
+*.iml
+.idea/
+*.class
+/data/
